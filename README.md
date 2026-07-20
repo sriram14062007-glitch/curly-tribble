@@ -68,7 +68,7 @@ AURA 2026 demonstrates **logical decision-making based on user context**:
 ### Installation & Launch
 1. Clone the repository and install dependencies:
    ```powershell
-   git clone <YOUR_PUBLIC_GITHUB_REPO_URL>
+   git clone <github.com/sriram14062007-glitch/curly-tribble>
    cd fifa-wc2026-aura-ai
    npm install
    ```
